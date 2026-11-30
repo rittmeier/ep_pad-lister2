@@ -2,6 +2,7 @@
   "parts": [
     {
       "name": "ep_pad-lister2",
+      "pre": ["ep_small_list/small_list"],
       "hooks": {
         "expressCreateServer" : "ep_pad-lister2/index:registerRoute",
         "eejsBlock_indexWrapper": "ep_pad-lister2/index"

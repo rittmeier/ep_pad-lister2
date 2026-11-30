@@ -1,6 +1,6 @@
 {
   "name": "ep_pad-lister2",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Pad overview for Etherpad 3.x with custom titles, translations and Colibris dark mode support.",
   "author": {
     "name": "Florian Rittmeier",
